@@ -1,5 +1,15 @@
 label scenario_2b:
 
+    stop music fadeout 2.0
+
+    $ renpy.music.set_volume(1.0, delay=0.0, channel="stem1")
+    $ renpy.music.set_volume(0.0, delay=0.0, channel="stem2")
+    $ renpy.music.set_volume(0.0, delay=0.0, channel="stem3")
+
+    $ renpy.music.play("audio/stem/stem_LoveLife.ogg", channel="stem1", loop=True, fadein=2.0, synchro_start=True)
+    $ renpy.music.play("audio/stem/stem_InTheAir.ogg", channel="stem2", loop=True, synchro_start=True)
+    $ renpy.music.play("audio/stem/stem_AllSmiles.ogg", channel="stem3", loop=True, synchro_start=True)
+    
     "Robert is complaining about his love life before turning his focus to you."
 
     "He asks you if you'd date him."
@@ -8,6 +18,7 @@ label scenario_2b:
 
     menu:
         "Never...":
+            $ renpy.music.set_volume(1.0, delay=2.0, channel="stem2")
             jump never_date
 
         "Say nothing.":
@@ -17,6 +28,7 @@ label scenario_2b:
             jump i_guess
 
         "Maybe at another point...":
+            $ renpy.music.set_volume(1.0, delay=2.0, channel="stem3")
             jump another_point
 
 

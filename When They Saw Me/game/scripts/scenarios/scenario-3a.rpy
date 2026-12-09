@@ -1,15 +1,17 @@
 label scenario_3a:
-    
+
     "Gavyn is complaining about his love life. He asks you if you think he's even datable."
 
     menu:
         "Reassure him.":
+            $ renpy.music.set_volume(1.0, delay=2.0, channel="stem2")
             jump reassure_him
 
         "Playfully roast him.":
             jump playfully_roast
 
         "Refuse to answer.":
+            $ renpy.music.set_volume(1.0, delay=2.0, channel="stem2")
             jump refuse_answer
     
     jump scenario_4a

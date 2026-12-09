@@ -1,5 +1,15 @@
 label scenario_4a:
     
+    stop music fadeout 2.0
+
+    $ renpy.music.set_volume(1.0, delay=0.0, channel="stem1")
+    $ renpy.music.set_volume(0.0, delay=0.0, channel="stem2")
+    $ renpy.music.set_volume(0.0, delay=0.0, channel="stem3")
+
+    $ renpy.music.play("audio/stem/stem_Wired.ogg", channel="stem1", loop=True, fadein=2.0, synchro_start=True)
+    $ renpy.music.play("audio/stem/stem_SoWhatDoYouThink.ogg", channel="stem2", loop=True, synchro_start=True)
+    $ renpy.music.play("audio/stem/stem_NotMyTaste.ogg", channel="stem3", loop=True, synchro_start=True)
+
     "You and Gavyn are on a walk. You plan on heading back in a few minutes 
     because it's starting to get dark."
 
@@ -17,11 +27,14 @@ label scenario_4a:
     
     "\"So… What did you think?\""
 
+    $ renpy.music.set_volume(1.0, delay=2.0, channel="stem2")
+
     menu:
         "\"It was great! I loved the melody.\"":
             jump loved_melody
 
         "\"Not really my taste, I think\"":
+            $ renpy.music.set_volume(1.0, delay=2.0, channel="stem3")
             jump not_my_taste
 
         "\"Why'd you play this for me?\"":
@@ -39,6 +52,8 @@ label loved_melody:
 
     "He often asks to go on more walks, showing you more songs like this one, 
     taking you to similarly remote spots when he does so."
+
+    $ renpy.music.set_volume(1.0, delay=2.0, channel="stem3")
 
     jump scenario_3_5a
 
@@ -60,6 +75,8 @@ label why_play:
     It really speaks to how I feel about love.\""
 
     "Especially when I'm not sure if the feelings are requited"
+
+    $ renpy.music.set_volume(1.0, delay=2.0, channel="stem3")
     
     jump scenario_3_5a
 
@@ -71,5 +88,6 @@ label intense_words:
 
     "When he discovers new songs now, he sends them to you and tries to start up a conversation about the lyrics."
 
+    $ renpy.music.set_volume(1.0, delay=2.0, channel="stem3")
     
     jump scenario_3_5a

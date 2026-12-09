@@ -64,12 +64,15 @@ style slider:
     ysize gui.slider_size
     base_bar Frame("gui/slider/horizontal_[prefix_]bar.png", gui.slider_borders, tile=gui.slider_tile)
     thumb "gui/slider/horizontal_[prefix_]thumb.png"
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style vslider:
     xsize gui.slider_size
     base_bar Frame("gui/slider/vertical_[prefix_]bar.png", gui.vslider_borders, tile=gui.slider_tile)
     thumb "gui/slider/vertical_[prefix_]thumb.png"
-
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style frame:
     padding gui.frame_borders.padding
@@ -225,6 +228,8 @@ style choice_vbox:
 
 style choice_button is default:
     properties gui.button_properties("choice_button")
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style choice_button_text is default:
     properties gui.text_properties("choice_button")
@@ -273,6 +278,7 @@ style quick_menu:
 
 style quick_button:
     properties gui.button_properties("quick_button")
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style quick_button_text:
     properties gui.text_properties("quick_button")
@@ -339,6 +345,8 @@ style navigation_button_text is gui_button_text
 style navigation_button:
     size_group "navigation"
     properties gui.button_properties("navigation_button")
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style navigation_button_text:
     properties gui.text_properties("navigation_button")
@@ -712,12 +720,16 @@ style page_label_text:
 
 style page_button:
     properties gui.button_properties("page_button")
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style page_button_text:
     properties gui.text_properties("page_button")
 
 style slot_button:
     properties gui.button_properties("slot_button")
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style slot_button_text:
     properties gui.text_properties("slot_button")
@@ -781,14 +793,14 @@ screen preferences():
                         label _("Music Volume")
 
                         hbox:
-                            bar value Preference("music volume")
+                            bar value Preference("music volume") range 0.52
 
                     if config.has_sound:
 
                         label _("Sound Volume")
 
                         hbox:
-                            bar value Preference("sound volume")
+                            bar value Preference("sound volume") range 0.8
 
                             if config.sample_sound:
                                 textbutton _("Test") action Play("sound", config.sample_sound)
@@ -798,7 +810,7 @@ screen preferences():
                         label _("Voice Volume")
 
                         hbox:
-                            bar value Preference("voice volume")
+                            bar value Preference("voice volume") range 0.7
 
                             if config.sample_voice:
                                 textbutton _("Test") action Play("voice", config.sample_voice)
@@ -853,6 +865,8 @@ style radio_vbox:
 style radio_button:
     properties gui.button_properties("radio_button")
     foreground "gui/button/radio_[prefix_]foreground.png"
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style radio_button_text:
     properties gui.text_properties("radio_button")
@@ -863,17 +877,23 @@ style check_vbox:
 style check_button:
     properties gui.button_properties("check_button")
     foreground "gui/button/check_[prefix_]foreground.png"
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style check_button_text:
     properties gui.text_properties("check_button")
 
 style slider_slider:
     xsize 525
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style slider_button:
     properties gui.button_properties("slider_button")
     yalign 0.5
     left_margin 15
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style slider_button_text:
     properties gui.text_properties("slider_button")
@@ -1119,6 +1139,8 @@ style help_text is gui_text
 style help_button:
     properties gui.button_properties("help_button")
     xmargin 12
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style help_button_text:
     properties gui.text_properties("help_button")
@@ -1197,6 +1219,8 @@ style confirm_prompt_text:
 
 style confirm_button:
     properties gui.button_properties("confirm_button")
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style confirm_button_text:
     properties gui.text_properties("confirm_button")
@@ -1410,6 +1434,8 @@ style nvl_button:
     properties gui.button_properties("nvl_button")
     xpos gui.nvl_button_xpos
     xanchor gui.nvl_button_xalign
+    hover_sound "audio/sfx/sfx_Hover.ogg"
+    activate_sound "audio/sfx/sfx_Click.ogg"
 
 style nvl_button_text:
     properties gui.text_properties("nvl_button")

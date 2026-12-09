@@ -1,22 +1,22 @@
 ﻿## START OF STORY ## 
 
-
 # This script contains code for the intro squence of the game 
 # This will jump to other scenarios
 
 # a tree for scenario ordering can be found below 
 
 label start:
-
-    stop music fadeout 3.0
+    $ renpy.music.play("audio/ost/ost_Orientation.ogg", channel="music2", loop=True, fadein=4.0)
+    $ renpy.music.stop(channel="music", fadeout=4.0)
 
     scene intro
     
     N "This is the digital implementation of the paper prototype"
 
 
-    #change the color of this text to indicate it is improtant 
-    N "Trigger warning: We intend this game to deal with topics such as stalking and manipulation. These aren’t extremely present within the short scope of this prototype, but the scenes do involve characters making comments about the main character’s body."
+    #the color of this text is red
+    N "{color=#f00}Trigger warning: We intend this game to deal with topics such as stalking and manipulation.{/color}"
+    N "{color=#f00}These aren’t extremely present within the short scope of this prototype, but the scenes do involve characters making awkward and uncomfortable comments.{/color}"
     
     N "You play as Logan, a first-year female college student who is going through orientation week."
 
