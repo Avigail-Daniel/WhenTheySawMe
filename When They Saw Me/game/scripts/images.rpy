@@ -8,4 +8,4 @@
 
 ## SCENES ##
 
-image bg_croked = "Background_Crooked.png"
+image bg_crooked = "Background_Crooked.png"

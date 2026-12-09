@@ -384,7 +384,7 @@ style main_menu_title is main_menu_text
 style main_menu_version is main_menu_text
 
 style main_menu_frame:
-    xsize 420
+    xsize 4200
     yfill True
 
     background "gui/overlay/main_menu.png"
