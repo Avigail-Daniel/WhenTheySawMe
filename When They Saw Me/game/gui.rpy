@@ -57,19 +57,22 @@ define gui.interface_text_color = '#ffffff'
 ## Fonts and Font Sizes ########################################################
 
 ## The font used for in-game text.
-define gui.text_font = "fonts/PopHappiness.OTF"
+define gui.text_font = "fonts/ShortStack-Regular.ttf"
 
 ## The font used for character names.
-define gui.name_text_font = "fonts/Splash-Regular.ttf"
+define gui.name_text_font = "fonts/OoohBaby-Regular.ttf"
 
 ## The font used for out-of-game text.
-define gui.interface_text_font = "fonts/PopHappiness.OTF"
+define gui.interface_text_font = "fonts/Montserrat-Regular.ttf"
+
+## The font used for the titl
+define gui.title_text_font = "OoohBaby-Regular.ttf"
 
 ## The size of normal dialogue text.
-define gui.text_size = 33
+define gui.text_size = 30
 
 ## The size of character names.
-define gui.name_text_size = 45
+define gui.name_text_size = 55
 
 ## The size of text in the game's user interface.
 define gui.interface_text_size = 33
@@ -81,7 +84,7 @@ define gui.label_text_size = 36
 define gui.notify_text_size = 24
 
 ## The size of the game's title.
-define gui.title_text_size = 75
+define gui.title_text_size = 100
 
 
 ## Main and Game Menus #########################################################
