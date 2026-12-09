@@ -62,7 +62,8 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-define config.main_menu_music = "audio/when-they-saw-me-v2.ogg"
+define config.main_menu_music = "audio/ost/ost_Enrollment.ogg"
+define config.main_menu_music_fadein = 1.0
 
 
 ## Transitions #################################################################
@@ -127,6 +128,13 @@ default preferences.text_cps = 0
 ## to 30 being the valid range.
 
 default preferences.afm_time = 15
+
+
+## Custom max volume levels for music, sound effects, and voice.
+
+default preferences.volume.music = 0.52
+default preferences.volume.sfx = 0.8
+default preferences.volume.voice = 0.7
 
 
 ## Save directory ##############################################################

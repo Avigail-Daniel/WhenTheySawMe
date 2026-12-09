@@ -1,5 +1,8 @@
 label scenario_1a:
 
+    $ renpy.music.play("audio/ost/ost_GreekFood.ogg", channel="music", loop=True, fadein=4.0)
+    $ renpy.music.stop(channel="music2", fadeout=4.0)
+
     "You and your whole orientation group are at a Greek Food place on campus"
     "One of the guys you've been chatting with walks over to find you"
     Logan "Oh, hey Gavyn" 
