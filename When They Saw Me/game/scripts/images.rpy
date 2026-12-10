@@ -4,6 +4,37 @@
 
 # Robert 
 
+image robert Anger = "Robert_Anger.png"
+image robert Apprehensive = "Robert_Apprehensive.png"
+image robert Disapointed = "Robert_Disapointed.png"
+image robert Disbelief = "Robert_Disbelief.png"
+image robert Disgusted = "Robert_Disgusted.png"
+image robert Ehhh = "Robert_Ehhh.png"
+image robert Embarassed = "Robert_Embarassed.png"
+image robert Evil = "Robert_Evil.png"
+image robert Furrowed = "Robert_Furrowed.png"
+image robert GonnaGetcha = "Robert_GonnaGetcha.png"
+image robert HoldOff = "Robert_HoldOff.png"
+image robert Laugh = "Robert_Laugh.png"
+image robert Nah = "Robert_Nah.png"
+image robert Negotiation = "Robert_Negotiation.png"
+image robert Neutral = "Robert_Neutral.png"
+image robert Nice = "Robert_Nice.png"
+image robert OpenArmsHappy = "Robert_OpenArmsHappy.png"
+image robert OverIt = "Robert_OverIt.png"
+image robert RedFace = "Robert_RedFace.png"
+image robert SHocked = "Robert_SHocked.png"
+image robert SupaLaugh = "Robert_SupaLaugh.png"
+image robert Talk1 = "Robert_Talk1.png"
+image robert Talk2 = "Robert_Talk2.png"
+image robert Talk3 = "Robert_Talk3.png"
+image robert Talk4 = "Robert_Talk4.png"
+image robert Thinking = "Robert_Thinking.png"
+image robert ThumbsUp = "Robert_ThumbsUp.png"
+image robert UhHuh = "Robert_UhHuh.png"
+image robert WeirdLaugh = "Robert_WeirdLaugh.png"
+image robert WhoaThere = "Robert_WhoaThere.png"
+image robert WoaWoaWoa = "Robert_WoaWoaWoa.png"
 
 
 ## SCENES ##
