@@ -8,13 +8,13 @@ label scenario_1a:
     $ renpy.music.play("audio/ost/ost_GreekFood.ogg", channel="music", loop=True, fadein=4.0)
     $ renpy.music.stop(channel="music2", fadeout=4.0)
 
-    scene bg FoodPlace1
+    scene bg FoodPlace1 at center
     with fade
 
     "You arrive with your orientation group to a Greek restaurant on campus."
     "As you look at the food eagerly, you notice another student looking warily at the menu."
 
-    show gavyn Disapproving
+    show gavyn Disapproving at characterCentered
     with dissolve
 
     Logan "Hey, Gavyn right?"
@@ -94,18 +94,18 @@ label runaways:
 
     Logan "Hey Jackie, are you alright if we head to the place across from here?"
 
-    jackie "Yeah that's fine. Just pay attention to the group chat for when it's time for us to move out to the club fair."
+    Jackie "Yeah that's fine. Just pay attention to the group chat for when it's time for us to move out to the club fair."
+
+    scene bg Cantina at center
+    with fade
 
     "You motion to Gavyn to follow you and you end up at Homestyles."
     "He looks at the menu and eagerly picks chicken tenders and fries."
     "You decide to grab a burger and get the food soon after."
 
-    scene bg Cantina
-    with fade
-
     "Gavyn gleefully devours his food, while you take your time to enjoy your choice."
 
-    show gavyn Gotchu
+    show gavyn Gotchu at characterCentered
     Gavyn "You know what this means?"
 
     Logan "Hmm?"
