@@ -30,7 +30,7 @@ label say_nothing_1_5a:
     Logan "...Never mind, it’s fine. Maybe I can just ignore it? And then he can realize on his own that I don’t like it. That way I don’t hurt his feelings."
     
     show gavyn HandOnShoulder
-    Gavyn "You good, Butterfly?"
+    Gavyn "You good, [gavyn_nickname]?"
 
     Logan "{i}...Still don’t like it though.{\i}"
     
@@ -38,7 +38,7 @@ label say_nothing_1_5a:
     
     hide gavyn
     with dissolve
-    "You attempt to ignore him when he calls you \"Butterfly\" going on, trying to get him to realize that you don’t like the name."
+    "You attempt to ignore him when he calls you \"[gavyn_nickname]\" going on, trying to get him to realize that you don’t like the name."
     
     "He doesn’t realize it, and he starts getting louder and louder when calling you the nickname to try to get your attention, drawing attention to you two."
     

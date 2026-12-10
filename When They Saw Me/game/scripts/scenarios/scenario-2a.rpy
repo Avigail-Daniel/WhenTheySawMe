@@ -1,6 +1,6 @@
 label scenario_2a:
 
-    scene bg Ref_Background_Cantina at center
+    scene bg Cantina at center
 
     "After the planned activity, OL Jackie takes you all to the main dining hall on campus. Everything there looks like it was crafted with about as much care as an underpaid student worker can have."
 
@@ -18,7 +18,7 @@ label scenario_2a:
 
     centered "{b}BZZ-ZZT{/b}"
 
-    Student_Worker "Hey, sorry. Do you mind tapping again?"
+    student_worker "Hey, sorry. Do you mind tapping again?"
 
     Logan "Yeah, one sec."
 
@@ -32,7 +32,7 @@ label scenario_2a:
 
     Logan "You're serious?"
 
-    Student_Worker "Sorry, miss. We can't accept cash."
+    student_worker "Sorry, miss. We can't accept cash."
 
     Gavyn "Here, I can cover for you."
 
