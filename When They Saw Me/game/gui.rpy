@@ -90,7 +90,7 @@ define gui.title_text_size = 100
 ## Main and Game Menus #########################################################
 
 ## The images used for the main and game menus.
-define gui.main_menu_background = "images/Backgrounds/Background_Crooked.png"
+define gui.main_menu_background = "images/Backgrounds/Background_Outside-1.png"
 define gui.game_menu_background = "gui/game_menu.png"
 
 
