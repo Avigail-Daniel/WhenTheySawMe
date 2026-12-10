@@ -100,12 +100,14 @@ label runaways:
     with fade
 
     "You motion to Gavyn to follow you and you end up at Homestyles."
+
+    show gavyn Yes at characterCentered
     "He looks at the menu and eagerly picks chicken tenders and fries."
     "You decide to grab a burger and get the food soon after."
 
     "Gavyn gleefully devours his food, while you take your time to enjoy your choice."
 
-    show gavyn Gotchu at characterCentered
+    show gavyn Gotchu 
     Gavyn "You know what this means?"
 
     Logan "Hmm?"
