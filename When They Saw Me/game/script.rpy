@@ -9,9 +9,9 @@ label start:
     $ renpy.music.play("audio/ost/ost_Orientation.ogg", channel="music2", loop=True, fadein=4.0)
     $ renpy.music.stop(channel="music", fadeout=4.0)
 
-    scene intro
+    scene bg evil Crooked
     
-    N "This is the digital implementation of the paper prototype"
+    N "Welcome to the alpha build of When They Saw Me"
 
 
     #the color of this text is red
