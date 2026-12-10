@@ -2,13 +2,13 @@ label scenario_1_5a:
     scene bg Quad2 at center
     with fade
 
-    "After the experience with Robert, you also realize that you’re not ok with Gavyn calling you \"Butterfly\"."
+    "After the experience with Robert, you also realize that you’re not ok with Gavyn calling you \"[gavyn_nickname]\"."
 
     "Once you and Robert return to the group, you motion for Gavyn to step away from the group and he eagerly follows you."
 
     show gavyn SlightHappy at characterCentered
     with dissolve
-    Gavyn "Hi Butterfly! I just heard about a snack shop on campus, you wanna go check it out?"
+    Gavyn "Hi [gavyn_nickname]! I just heard about a snack shop on campus, you wanna go check it out?"
 
     # If the player chose the ‘There’s not much I can do…’ option
     # Gavyn #I’m kinda hungry and after I wasted my money the other day, I’m eager to check it out."
@@ -44,6 +44,7 @@ label say_nothing_1_5a:
     
     "Eventually, he gives up, only occasionally calling you by the nickname but mainly using your real name."
 
+    $gavyn_relationship_route = "say_nothing"
     jump scenario_2a
 
 label just_stop:
@@ -57,14 +58,14 @@ label just_stop:
     "He stares at you for a moment. The silence begins to become awkward."
     
     show gavyn Shrug
-    Gavyn "Sure, but it’s gonna take me a while to get used to it. I started referring to you as \"Butterfly\" in my head."
+    Gavyn "Sure, but it’s gonna take me a while to get used to it. I started referring to you as \"[gavyn_nickname]\" in my head."
 
     Logan "That’s fine, as long as you do your best."
 
     Logan "{i}It worked out, good.{/i}"
 
     "The two of you return to the group, with Robert giving you a questioning glance which you return with a smile."
-    "Gavyn occasionally calls you \"Butterfly\" going on. After the fifth time, you gently try to remind him not to call you that."
+    "Gavyn occasionally calls you \"[gavyn_nickname]\" going on. After the fifth time, you gently try to remind him not to call you that."
     
     show gavyn PlainAndSimple
     Gavyn "Sorry, still trying to get used to it."
@@ -74,6 +75,8 @@ label just_stop:
     hide gavyn
     with dissolve
     
+    $gavyn_relationship_route = "please_stop"
+
     jump scenario_2a
 
 
@@ -84,7 +87,7 @@ label leave_me_alone:
     show gavyn Confused
     Gavyn "Stop calling you what?"
 
-    Logan "Butterfly. I don’t like it."
+    Logan "[gavyn_nickname]. I don’t like it."
 
     show gavyn FeelsForYou
     Gavyn "It’s just a nickname, what’s so wrong with that?"

@@ -1,5 +1,5 @@
 default gavyn_nickname = ""
-
+default gavyn_relationship_route = ""
 transform center:
     xalign 0.5 
     yalign 0.5
