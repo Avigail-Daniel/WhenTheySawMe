@@ -67,7 +67,7 @@ label greek_guru:
     "He orders the same as you, and the orientation group sits down together to eat."
     "There's jokes and laughing galore, and through it all Gavyn sits quietly by you, eating his gyro."
 
-    show gavyn SlightlyHappy
+    show gavyn SlightHappy
     Gavyn "You are officially my Greek Guru now."
 
     Logan "What?"
@@ -195,5 +195,5 @@ label miss_independence:
 
 label gavyn_food_choice_end:
     
-    jump scenario_2a
+    jump scenario_1b
 

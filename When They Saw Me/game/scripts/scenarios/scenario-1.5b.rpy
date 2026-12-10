@@ -117,7 +117,7 @@ label gentle_response:
 
 label explore_campus:
 
-    hide robert
+    hide robert 
     with dissolve
 
     "The two of you explore the campus, trying to find every nook and cranny, every secret space."

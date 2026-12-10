@@ -1,88 +1,183 @@
 label scenario_2a:
 
-    "You and Gavyn are waiting in line to check out, warm food in your hands."
+    scene bg Ref_Background_Cantina at center
 
-    "As you swipe your card, it makes a noise and declines."
+    "After the planned activity, OL Jackie takes you all to the main dining hall on campus. Everything there looks like it was crafted with about as much care as an underpaid student worker can have."
 
-    "Looks like you don't have enough funds."
+    "You look around and you spot it."
 
-    Gavyn "Oh no, [gavyn_nickname]-- is everything ok?"
+    "Ambrosia but made by Italians."
 
-    Gavyn "I can cover the bill for you, if you'd like"
+    "Pizza."
 
-    "You politely decline, motioning to put the food away, but he insists."
+    "You eagerly make your way to the station."
+
+    "The student worker looks on in disinterest as you plate up a few slices and giddily make your way to the register."
+
+    "You place your ID on the card reader and start to leave when-"
+
+    centered "{b}BZZ-ZZT{/b}"
+
+    Student_Worker "Hey, sorry. Do you mind tapping again?"
+
+    Logan "Yeah, one sec."
+
+    "And it happens again."
+
+    centered "{b}BZZ-ZZT{/b}"
+
+    "You could have sworn you and your parents had loaded it up with enough cash that you should've been able to eat fine for at least the first three months if rationed properly."
+
+    "You reach for your wallet, open it up, and reach for a few bills, but the student worker shakes their head."
+
+    Logan "You're serious?"
+
+    Student_Worker "Sorry, miss. We can't accept cash."
+
+    Gavyn "Here, I can cover for you."
+
+    "You look behind you and see Gavyn offering his ID to you."
+
+    # Gavyn's dialogue changes depending on previous choices.
+
+    if gavyn_relationship_route == "say_nothing" or gavyn_relationship_route == "please_stop":
+
+        Gavyn "I can spare a few dollars for [gavyn_nickname]."
+
+        show gavyn FeelsForYou at characterCentered
+
+    elif gavyn_relationship_route == "leave_me_alone":
+
+        Gavyn "I can spare a few bucks for you, Logan."
+
+        show gavyn Disapproving at characterCentered
+
+    # If the player previously asked a student worker for help,
+    # the student worker notices the interaction.
+
+    if asked_student_worker_for_help:
+
+        "The student worker gives the both of you a look like, \"You guys are already dating?\" but says nothing."
 
     menu:
-        "How do you respond?"
 
         "No thanks, I'll eat later.":
-            jump decline_food
+            jump cantina_refuse_food
 
         "Oh, thanks! I'll pay you back later.":
-            jump repay_food
+            jump cantina_payback
 
         "That'd be great, thank you!":
-            jump accept_food
+            jump cantina_accept_treat
 
         "I'm okay, you don't need to help me.":
-            jump refuse_help
+            jump cantina_refuse_help
 
 
-label decline_food:
+label cantina_refuse_food:
 
-    "You refuse the offer, telling Gavyn you'll just eat later or find someplace that takes cash."
+    Logan "It's fine, I'll just eat later, no big deal. Or I can find someplace that takes cash, that works too."
 
-    "He nods, and decides he'll just get food with you later. He puts his away now, too."
+    Gavyn "If that's what you want. I'll wait to eat with you then."
 
-    "From then on, Gavyn consistently checks in to make sure you have enough money and that you've eaten for the day."
+    show gavyn Confused at characterCentered
 
-    jump scenario_1b
-    return
+    Logan "You can still eat, y'know."
+
+    Gavyn "Nah, I'll wait. Not too hungry anyways."
+
+    show gavyn Shrug at characterCentered
+
+    "You nod."
+
+    "As you continue through the week, he constantly asks whether you've eaten anything in the last three hours, and insists that you do if you haven't."
+
+    "You have to tell him no quite a few times."
+
+    "Every time you get food together, he also checks to see if you have enough money."
+
+    jump cantina_scene_end
 
 
-label repay_food:
+label cantina_payback:
 
     "Gavyn gets Logan their food."
 
-    "He pays, and you eventually pay him back."
+    Logan "Thanks! I'll pay you back later!"
 
-    "He continues to offer every time you two get food together, making jokes about the first time it happened."
+    Gavyn "Alright."
 
-    "He also sometimes asks you to cover him, despite never expressing a lack of funds."
+    show gavyn IKnewIt at characterCentered
 
-    "He acts like sharing money is a 'thing' between the two of you."
+    "He pays, and you bite into your pizza."
 
-    jump scenario_1b
-    return
+    Logan "So good."
 
+    "He chuckles, and you sit with the group."
 
-label accept_food:
+    "You do eventually pay him back later that day."
 
-    "Logan agrees."
+    "For the rest of the week, he offers to pay for you every time you get food, joking that you can just \"pay him back later like the first time.\""
 
-    "He tells you not to worry about paying him back, saying it's a treat for a new friend."
+    "He also sometimes asks you to cover for him."
 
-    "He continues to offer to pay for your lunches, even when you have the money to cover them yourself."
+    "Almost like sharing money is now a... \"thing\" between you two."
 
-    "Later on, if you were to express not wanting to spend time with him, he gets upset."
-
-    "He reminds you that he treats you well by paying for your lunches."
-
-    jump scenario_1b
-    return
+    jump cantina_scene_end
 
 
-label refuse_help:
+label cantina_accept_treat:
 
-    "Logan refuses, saying this is just a one-off and that they don't need the help."
+    "Gavyn gets Logan their food."
 
-    "You bite the bullet and refuse the help."
+    Logan "Thank you so much! That'll be great!"
 
-    "Gavyn looks a little offended."
+    Gavyn "Sure, anytime. Take it as a treat for a new friend."
 
-    "Later, they express that they're sorry you don't feel comfortable leaning on them for help."
+    show gavyn AnOfferYouCantRefuse at characterCentered
 
-    "They explain that it's frustrating to see a friend in need who refuses to let their friends lend a hand."
+    Logan "Sure!"
 
-    jump scenario_1b
-    return
+    "He pays for you, and you enjoy your pizza."
+
+    "You rejoin the group and sit to eat."
+
+    "He continues to offer to pay for you throughout the week, even when you have the funds to pay for yourself."
+
+    "Later on, on days when you want to spend time with Robert or your roommate, he gets upset and asks why you wouldn't want to hang out with him when he pays for your food."
+
+    jump cantina_scene_end
+
+
+label cantina_refuse_help:
+
+    "Logan refuses, saying this is just a one-off and they don't need the help."
+
+    Logan "I'm good, you don't need to waste your money on me. I'll eat later."
+
+    "Gavyn almost looks offended."
+
+    Gavyn "Well alright then."
+
+    show gavyn PensiveAnger at characterCentered
+
+    "You go sit at the group table, and then get food later on."
+
+    "Later on, Gavyn comes to apologize."
+
+    Gavyn "For being a bit short with you. I just get frustrated when a friend won't let me help them when I can. Like they don't feel comfortable letting me help."
+
+    show gavyn SlightlUpset at characterCentered
+
+    Logan "It's all good! I just didn't want to bother you."
+
+    Gavyn "It's not a bother. Next time, just let me help."
+
+    Logan "Alright..."
+
+    jump cantina_scene_end
+
+
+label cantina_scene_end:
+
+    jump scenario_2b
