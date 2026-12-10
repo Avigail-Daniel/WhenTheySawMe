@@ -4,7 +4,7 @@
 # ==========================================
 
 label scenario_1_5b:
-    scene bg Outside2
+    scene bg Outside2 at center
     with fade
 
     "After the club fair, you realize that you’re not as on board with the nickname as [RobName] is."
@@ -13,7 +13,7 @@ label scenario_1_5b:
 
     "The next morning you spot him walking to the dedicated meeting point for your orientation group and decide to talk to him."
 
-    show robert WeirdLaugh
+    show robert WeirdLaugh at characterCentered
     with dissolve
     Rob "Hey, good morning Logan! Seems like we’re both heading there early. Do you want to get a little exploration done first, Drink Darling?"
 

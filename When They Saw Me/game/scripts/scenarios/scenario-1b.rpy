@@ -5,7 +5,7 @@
 
 label scenario_1b:
 
-    scene bg FoodPlace1
+    scene bg FoodPlace1 at center
     with fade
 
     "After lunch, it doesn’t seem like you have anything for like a half hour. Perfect for a quick pick-me-up!"
@@ -18,7 +18,7 @@ label scenario_1b:
 
     Logan "Yeah… um… remind me of your name?"
 
-    show robert Negotiation
+    show robert Negotiation at characterCentered
     with dissolve
 
     $ RobName = "Robert"
@@ -44,7 +44,7 @@ label scenario_1b:
     hide robert
     with dissolve
 
-    scene bg CoffeeShop
+    scene bg CoffeeShop at center
     with fade
     "Soon after, you arrive at the cafe, Mocha Monica’s, and you quickly decide on your usual order."
 
@@ -52,7 +52,7 @@ label scenario_1b:
 
     Logan "See anything you like?"
 
-    show robert OverIt
+    show robert OverIt at characterCentered
     Rob "Not especially. Who knew that a cafe would primarily only have coffee-related drinks?"
 
     "You look at your phone and realize that there might not be enough time if he can’t decide on something."
@@ -156,7 +156,7 @@ label ask_barista:
     "They give you recommendations, and you go over them with Robert until he finds one he likes."
     "You both order after, and arrive at the next event just on time."
 
-    show robert ThumbsUp
+    show robert ThumbsUp at characterCentered
     with dissolve
     Rob "Thanks for that."
 
