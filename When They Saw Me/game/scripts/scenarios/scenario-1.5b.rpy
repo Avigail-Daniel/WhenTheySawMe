@@ -1,8 +1,24 @@
+# ==========================================
+# Robert Nickname Boundary Scenario
+# Scenario #1B
+# ==========================================
+
 label scenario_1_5b:
+    scene bg Outside2
+    with fade
 
-    "Through all of orientation, Robert has continued to call you the 'Drink Darling', however, the nickname has started making you uncomfortable."
+    "After the club fair, you realize that you’re not as on board with the nickname as [RobName] is."
 
-    "You ask him to stop, and he starts apologizing nonstop."
+    "You decide to pull him aside the next morning to discuss your feelings on it."
+
+    "The next morning you spot him walking to the dedicated meeting point for your orientation group and decide to talk to him."
+
+    show robert WeirdLaugh
+    with dissolve
+    Rob "Hey, good morning Logan! Seems like we’re both heading there early. Do you want to get a little exploration done first, Drink Darling?"
+
+    Logan "{i}That nickname is starting to make me uncomfortable. Almost feels condescending. But he made it for me. Would it be too rude to ask him to stop?{/i}"
+
 
     menu:
         "What do you do?"
