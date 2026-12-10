@@ -19,12 +19,12 @@ label scenario_1a:
 
     Logan "Hey, Gavyn right?"
 
-    show gavyn IKnewIt
+    show gavyn IKnewIt at characterCentered
     Gavyn "Oh, yeah. And you're Logan? The applied math major of the group?"
 
     Logan "Yup. You good over there? You look kinda stressed."
 
-    show gavyn Frustrated
+    show gavyn Frustrated at characterCentered
     Gavyn "Yeah, just haven't had Greek before."
 
     Logan "Really? Greek food is great!"
@@ -56,18 +56,18 @@ label greek_guru:
 
     Logan "Here, I can help you pick something out."
 
-    show gavyn Confused
+    show gavyn Confused at characterCentered
     Gavyn "Really?"
 
     Logan "Sure! I personally love a good Lamb Gyro."
 
-    show gavyn IKnewIt
+    show gavyn IKnewIt at characterCentered
     Gavyn "Then I'll try that!"
 
     "He orders the same as you, and the orientation group sits down together to eat."
     "There's jokes and laughing galore, and through it all Gavyn sits quietly by you, eating his gyro."
 
-    show gavyn SlightHappy
+    show gavyn SlightHappy at characterCentered
     Gavyn "You are officially my Greek Guru now."
 
     Logan "What?"
@@ -107,12 +107,12 @@ label runaways:
 
     "Gavyn gleefully devours his food, while you take your time to enjoy your choice."
 
-    show gavyn Gotchu 
+    show gavyn Gotchu  at characterCentered
     Gavyn "You know what this means?"
 
     Logan "Hmm?"
 
-    show gavyn HandOnShoulder
+    show gavyn HandOnShoulder at characterCentered
     Gavyn "We're the Runaways now! And Runaways stick together!"
 
     "He grabs your shoulder and pulls you close."
@@ -139,12 +139,12 @@ label butterfly:
 
     "Eventually, the three of you pick something out for Gavyn and you join the orientation group."
 
-    show gavyn Confused
+    show gavyn Confused at characterCentered
     Gavyn "You're quite the social butterfly, aren't you?"
 
     Logan "What do you mean?"
 
-    show gavyn AnOfferYouCantRefuse
+    show gavyn AnOfferYouCantRefuse at characterCentered
     Gavyn "I don't think most people would ask for recommendations, at least on a college campus. So you're a social butterfly!"
 
     Logan "I guess by some logic..."
@@ -163,24 +163,25 @@ label miss_independence:
 
     Logan "Worst comes to worst, you'll know what not to get in the future."
 
-    show gavyn Frustrated
+    show gavyn Frustrated at characterCentered
     "Gavyn grumbles to himself."
 
     Gavyn "I get it, I'll do it myself."
 
     "He randomly decides on beef kabobs and stands with you, waiting for food."
 
-    show gavyn Neutral
+    show gavyn Neutral at characterCentered
     Gavyn "Props to you for knowing how to do stuff on your own."
 
     "Gavyn pauses for a second."
 
-    show gavyn SlightlyHappy
+    show gavyn SlightHappy at characterCentered
     Gavyn "You're Miss Independent!"
 
     Logan "Excuse me?"
 
-    show gavyn AnOfferYouCantRefuse
+    show gavyn AnOfferYouCantRefuse at characterCentered
+    
     Gavyn "Yeah, 'cause you're like 'I can do this on my own, and so should you.'"
 
     "After getting his food, he barely touches it, only taking small nibbles here and there."
