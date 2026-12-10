@@ -19,6 +19,27 @@ label scenario_1_5b:
 
     Logan "{i}That nickname is starting to make me uncomfortable. Almost feels condescending. But he made it for me. Would it be too rude to ask him to stop?{/i}"
 
+    show robert HoldOff
+    Rob "Everything alright?"
+
+    Logan "{i}Still...{\i}"
+
+    Logan "Could you…not call me that?"
+
+    show robert Talk3
+    Rob "You mean ‘Drink Darling’?"
+
+    Logan "Yeah, it makes me kinda uncomfortable…"
+
+    show robert Embarassed
+    Rob "Oh my gosh, I’m so sorry! I didn’t realize it was making you feel that way. I’m so so sorry!"
+
+    Logan "No, it’s–"
+
+    show robert Ehhh
+    Rob "I’ll find a way to make it up to you! I’m just so sorry!"
+
+    Logan "{i}This is getting out of hand...{\i}"
 
     menu:
         "What do you do?"
@@ -35,37 +56,74 @@ label scenario_1_5b:
 
 label drop_matter:
 
-    "You try to take back what you said, saying it's alright that he calls you that."
+    Logan "You know what, never mind. You can keep calling me that if it gets you to stop apologizing."
 
-    "He interrupts you, saying that you said you didn't want to be called that, and he should respect your choices."
+    show robert Nah
+    Rob "No way."
 
-    Rob "It wouldn't be the same anymore anyway..."
+    Logan "Huh?"
 
-    "He sounds disappointed, but overall accepting of this outcome."
-
-    jump scenario_1_5a
+    show robert HoldOff
+    Rob "You said it makes you uncomfortable. Besides, it wouldn’t be an endearing nickname if you didn’t like it."
     
+    Logan "...Thanks."
+
+    Logan "{i}He sounds a little disappointed, but I’m glad he’s stopping.{\i}"
+
+    "Robert follows you seemingly slightly dejected, but overall in a good mood."
+
+    jump explore_campus
 
 
 label harsh_response:
 
     "You somewhat harshly tell him to never call you that again."
+    "He starts blubbering, making you feel a little bad for being so harsh, but it’s for the best."
 
-    "He starts blubbering, making you feel a little bad for being so harsh, but it's for the best."
+    Logan "Just don’t call me that again."
 
-    "He promises not to call you 'Drink Darling' again, and follows through."
+    show robert HoldOff
+    Rob "Sorry…"
 
-    jump scenario_1_5a
+    Logan "Look, you don’t need to apologize anymore, it’s fine. Just never call me that again, and we’ll be good."
+
+    show robert Apprehensive
+    Rob "Alright…"
+
+    "He seems a bit put off, but follows you anyway."
+
+    jump explore_campus
     
-
 
 label gentle_response:
 
-    "You try to reassure him that it was an honest mistake, and that it'll be alright as long as he doesn't call you that anymore."
-
+    "You try to reassure him that it was an honest mistake, and that it’ll be alright as long as he doesn’t call you that anymore."
     "He thanks you for letting him know."
 
-    "He promises not to call you 'Drink Darling' again, and follows through."
+    Logan "It’s alright, an honest mistake. I mean, how could you have known?"
+    
+    show robert HoldOff
+    Rob "But…"
+    
+    Logan "As long as you don’t call me that again, we’re good."
+
+    show robert ThumbsUp
+    Rob "Alright!"
+
+    "Robert enthusiastically follows you."
+
+    jump explore_campus
+
+
+label explore_campus:
+
+    hide robert
+    with dissolve
+
+    "The two of you explore the campus, trying to find every nook and cranny, every secret space."
+    "Robert does his best to not call you by the nickname again. He slips up twice, but apologizes each time and then repeats the sentence with your name."
+    "After that, he doesn’t call you Drink Darling again. It’s nice."
 
     jump scenario_1_5a
+
     
