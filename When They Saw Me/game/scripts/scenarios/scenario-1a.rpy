@@ -150,6 +150,7 @@ label butterfly:
     Logan "I guess by some logic..."
 
     $ gavyn_nickname = "Butterfly"
+    $asked_student_worker_for_help = True
 
     jump gavyn_food_choice_end
 
@@ -181,7 +182,7 @@ label miss_independence:
     Logan "Excuse me?"
 
     show gavyn AnOfferYouCantRefuse at characterCentered
-    
+
     Gavyn "Yeah, 'cause you're like 'I can do this on my own, and so should you.'"
 
     "After getting his food, he barely touches it, only taking small nibbles here and there."
