@@ -1,12 +1,12 @@
 label scenario_5b:
 
-    scene bg Outside3
+    scene bg Outside3 at center
     with fade
 
     "You and Robert are hanging out towards the end of the orientation."
     "He seems uneasy and worried."
 
-    show robert Talk4
+    show robert Talk4 at characterCentered
     with dissolve
 
     Rob "Hey, Logan?"
@@ -109,10 +109,13 @@ label scenario_5b:
     show robert ThumbsUp
     Rob "Anytime."
 
+    hide robert 
+    with dissolve
+
     "Robert changes the topic to something more lighthearted, and the two of you chat for a bit."
     "Eventually, you split for the day, and you walk back to your dorms alone."
     "Robert’s words still echo in your mind."
 
     Logan "{i}I guess I should go talk to Gavyn.{\i}"
-
+    
     jump scenario_6a

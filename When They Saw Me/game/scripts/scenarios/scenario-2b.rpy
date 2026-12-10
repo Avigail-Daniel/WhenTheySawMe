@@ -10,7 +10,7 @@ label scenario_2b:
     $ renpy.music.play("audio/stem/stem_InTheAir.ogg", channel="stem2", loop=True, synchro_start=True)
     $ renpy.music.play("audio/stem/stem_AllSmiles.ogg", channel="stem3", loop=True, synchro_start=True)
     
-    scene bg Lounge
+    scene bg Lounge at center
     with fade
 
     "After your meal, you and Robert decide now’s the best time to explore the college proper more."
@@ -18,7 +18,7 @@ label scenario_2b:
 
     Logan "Hey, are you feeling alright?"
 
-    show robert Disapointed
+    show robert Disapointed at characterCentered
     with dissolve
     Rob "Yeah... my older sister got engaged last night and it seems like I’m the last single person in my family."
 
